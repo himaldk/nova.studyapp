@@ -1,0 +1,14 @@
+{
+  "name": "NOVA 3.0 Personal Learning OS",
+  "short_name": "NOVA",
+  "start_url": "/nova.studyapp/",
+  "scope": "/nova.studyapp/",
+  "display": "standalone",
+  "theme_color": "#080d19",
+  "background_color": "#080d19",
+  "description": "Offline-first personal study and syllabus tracker.",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
